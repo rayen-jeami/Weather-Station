@@ -15,10 +15,10 @@
 #include <RtcDS1302.h>
 
 // ---------- CONFIG ----------
-const char* WIFI_SSID = "Topnet";
-const char* WIFI_PASS = "rayenjemai2006";
-const char* BOT_TOKEN = "9082487385:AAHF2iJvk7HEmR5Z2aL4_9IrMzXak9EfrXE";
-const char* CHAT_ID   = "1767037307";    // digits only, YOUR id (not the bot's)
+const char* WIFI_SSID = "wifi";
+const char* WIFI_PASS = "password";
+const char* BOT_TOKEN = "bot token";
+const char* CHAT_ID   = "bot chat ID";    // digits only, YOUR id (not the bot's)
 
 // ---------- PINS (all on the 3V3 side of the board) ----------
 #define DHT_PIN    13
