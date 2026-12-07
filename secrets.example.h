@@ -4,5 +4,5 @@
 
 const char* WIFI_SSID = "YOUR_WIFI_NAME";
 const char* WIFI_PASS = "YOUR_WIFI_PASSWORD";
-const char* BOT_TOKEN = "123456789:YOUR_BOT_TOKEN_FROM_BOTFATHER";
+const char* BOT_TOKEN = "YOUR_BOT_TOKEN_FROM_BOTFATHER";
 const char* CHAT_ID   = "YOUR_TELEGRAM_CHAT_ID";   // digits only
